@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Shamil | Portfolio</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+
+  body {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #f1f1f1;
+    line-height: 1.6;
+    padding: 40px 20px;
+    min-height: 100vh;
+  }
+
+  .container {
+    max-width: 1000px;
+    margin: auto;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .header {
+    text-align: center;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 30px;
+    margin-bottom: 30px;
+  }
+
+  .avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #00d4ff, #00ff95);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 4rem;
+    font-weight: bold;
+    color: #0f2027;
+    box-shadow: 0 0 25px rgba(0, 212, 255, 0.6);
+    transition: transform 0.3s ease;
+  }
+
+  .avatar:hover {
+    transform: scale(1.05);
+  }
+
+  .header h1 {
+    font-size: 2.8rem;
+    background: linear-gradient(90deg, #00d4ff, #00ff95);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 10px;
+  }
+
+  .header p {
+    font-size: 1.1rem;
+    color: #cfcfcf;
+  }
+
+  section {
+    margin-top: 30px;
+  }
+
+  section h2 {
+    color: #00d4ff;
+    font-size: 1.6rem;
+    margin-bottom: 15px;
+    border-left: 5px solid #00ff95;
+    padding-left: 12px;
+  }
+
+  section p {
+    font-size: 1.05rem;
+    color: #e0e0e0;
+    margin-bottom: 12px;
+    text-align: justify;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+    margin-top: 10px;
+  }
+
+  .card {
+    background: rgba(255, 255, 255, 0.07);
+    padding: 15px 20px;
+    border-radius: 12px;
+    border-left: 4px solid #00d4ff;
+    transition: all 0.3s ease;
+  }
+
+  .card:hover {
+    background: rgba(0, 212, 255, 0.15);
+    transform: translateY(-3px);
+  }
+
+  ul {
+    list-style: none;
+    padding-left: 0;
+  }
+
+  ul li {
+    background: rgba(255, 255, 255, 0.06);
+    padding: 10px 15px;
+    margin: 6px 0;
+    border-radius: 8px;
+    border-left: 3px solid #00ff95;
+  }
+
+  .footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #aaa;
+    font-size: 0.9rem;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 20px;
+  }
+
+  @media (max-width: 600px) {
+    .header h1 { font-size: 2rem; }
+    .avatar { width: 120px; height: 120px; font-size: 3rem; }
+  }
+</style>
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="header">
+      <div class="avatar">S</div>
+      <h1>Hi, I'm Shamil 👋</h1>
+      <p>Final-Year B.Tech CSE Student | Aspiring Software Developer</p>
+    </div>
+
+    <section>
+      <h2>About Me</h2>
+      <p>
+        I'm a final-year (S7) B.Tech student in Computer Science and Engineering (CSE).
+        I am passionate about technology, software development, artificial intelligence,
+        and problem-solving. I enjoy learning new technologies and applying my knowledge
+        to real-world projects.
+      </p>
+      <p>
+        I am a quick learner with strong analytical thinking skills and a willingness to
+        continuously improve my technical and professional abilities. I enjoy working both
+        independently and as part of a team to solve challenges and build effective solutions.
+      </p>
+      <p>
+        Outside academics, I enjoy watching football, movies, gaming, and exploring different
+        foods and cultures. These interests help me maintain creativity, adaptability, and a
+        balanced perspective.
+      </p>
+    </section>
+
+    <section>
+      <h2>🎓 Education</h2>
+      <div class="card">
+        <strong>B.Tech in Computer Science and Engineering (CSE)</strong><br>
+        Currently in S7 (Final Year)
+      </div>
+    </section>
+
+    <section>
+      <h2>💻 Technical Skills</h2>
+      <div class="grid">
+        <div class="card">Python</div>
+        <div class="card">Java</div>
+        <div class="card">Data Structures & Algorithms</div>
+        <div class="card">Object-Oriented Programming</div>
+        <div class="card">Database Fundamentals</div>
+        <div class="card">Machine Learning Basics</div>
+        <div class="card">Problem Solving</div>
+        <div class="card">Microsoft Office Tools</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>🚀 Areas of Interest</h2>
+      <ul>
+        <li>Software Development</li>
+        <li>Artificial Intelligence</li>
+        <li>Machine Learning</li>
+        <li>Data Analytics</li>
+        <li>Emerging Technologies</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>💪 Strengths</h2>
+      <ul>
+        <li>Quick Learner</li>
+        <li>Strong Problem-Solving Skills</li>
+        <li>Team Player</li>
+        <li>Adaptable and Responsible</li>
+        <li>Good Communication Skills</li>
+        <li>Positive Attitude Towards Learning</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>🎯 Career Objective</h2>
+      <p>
+        To begin my career in the IT industry where I can apply my technical knowledge,
+        develop professional skills, contribute to organizational success, and grow as
+        a software professional through continuous learning and innovation.
+      </p>
+    </section>
+
+    <div class="footer">
+      © 2025 Shamil • Built with ❤️ using HTML & CSS
+    </div>
+
+  </div>
+
+</body>
+</html>
